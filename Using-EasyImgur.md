@@ -1,4 +1,4 @@
-- [Download EasyImgur.exe](https://github.com/Rycul/EasyImgur/releases), extract to a folder of your choosing (For example: C:\Program Files\EasyImgur\).
+- [Download EasyImgur](https://github.com/Rycul/EasyImgur/releases)(zip file), extract to a folder of your choosing (For example: C:\Program Files\EasyImgur\).
 
 - Run EasyImgur.exe, the EasyImgur icon will appear in your system tray:
 
