@@ -13,7 +13,8 @@
 ![](http://i.imgur.com/i34VILO.png)
 
 - Select *Authorize this app...*. This will open the Imgur authorization page in your browser. If you are already logged in, you will see this message:
-- ![](http://i.imgur.com/zdcWcp0.png)
+
+![](http://i.imgur.com/zdcWcp0.png)
 
 - Select *Allow* and copy the code that is displayed on the next page.
 
