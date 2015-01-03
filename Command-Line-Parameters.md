@@ -7,6 +7,6 @@ EasyImgur supports a number of different command-line parameters which can be us
 
 Some example command lines are as follows:
 
-`EasyImgur.exe /anonymous MyImage.jpg MyOtherImage.jpg`
-`EasyImgur.exe MyImage.jpg`
-`EasyImgur.exe "C:\MyFolder\"`
+- `EasyImgur.exe /anonymous MyImage.jpg MyOtherImage.jpg`
+- `EasyImgur.exe MyImage.jpg`
+- `EasyImgur.exe "C:\MyFolder\"`
