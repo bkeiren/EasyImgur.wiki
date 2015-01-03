@@ -7,6 +7,6 @@ EasyImgur supports a number of different command-line parameters which can be us
 
 Some example command lines are as follows:
 
-- `EasyImgur.exe /anonymous MyImage.jpg MyOtherImage.jpg`
-- `EasyImgur.exe MyImage.jpg`
-- `EasyImgur.exe "C:\MyFolder\"`
+- `EasyImgur.exe /anonymous MyImage.jpg MyOtherImage.jpg`: Uploads MyImage.jpg and MyOtherImage.jpg anonymously to Imgur.
+- `EasyImgur.exe MyImage.jpg`: Uploads MyImage.jpg to your Imgur account.
+- `EasyImgur.exe "C:\MyFolder\"`: Uploads the image files in C:\MyFolder\ to your Imgur account as an album.
