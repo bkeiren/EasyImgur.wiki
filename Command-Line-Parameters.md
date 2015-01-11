@@ -6,7 +6,7 @@ EasyImgur supports a number of different command-line parameters which can be us
 - `/noinfo`, `/q`: These options suppress informational tooltip notifications. Error messages are still displayed. This flag only applies to files specified in the same command; if EasyImgur continues running notifications will be re-enabled.
 - `/noerr`, `/qq`: These options behave like `/q`, but suppress all notifications, including errors. Takes priority over `/q`.
 - `<file name>`: This option dictates a file to upload to Imgur. When used in conjunction with `/anonymous` the file is uploaded anonymously instead of to an Imgur account.
-- `<folder>`: This option dictates a folder to upload to Imgur. Image files in the folder will be uploaded as an album. When used in conjuction with `/anonymous' the folder is uploaded anonymously instead of to an Imgur account.
+- `<folder>`: This option dictates a folder to upload to Imgur. Image files in the folder will be uploaded as an album. When used in conjuction with `/anonymous` the folder is uploaded anonymously instead of to an Imgur account.
 
 Some example command lines are as follows:
 
