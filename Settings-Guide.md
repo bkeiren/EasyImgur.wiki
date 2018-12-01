@@ -2,10 +2,13 @@
 
 EasyImgur has a number of different customizable settings. These can be accessed from the *General* tab in the EasyImgur settings window:
 
-![Settings tab screenshot](https://i.imgur.com/9WeCEzm.png)
+![General settings tab screenshot](assets/guide/settings_general.png)
 
 #### Copy links to clipboard
 Determines whether links to images that have successfully been uploaded are automatically placed on your clipboard (ready to be pasted somewhere with Ctrl+V).
+
+#### As HTTPS links
+Determines whether uploaded image links will be put on the clipboard as HTTPS links or HTTP links (if possible at all)
 
 #### Clear clipboard immediately on upload
 Determines whether the clipboard will be cleared after uploading from it.
@@ -44,3 +47,6 @@ EasyImgur will by default show a notification when it starts up to let you know 
 This option determines whether the following options are added to the file context menu (right click menu) to allow even easier uploading!:
     - Upload to Imgur
     - Upload to Imgur (anonymous)
+	
+#### Enable telemetry
+This option determines whether EasyImgur will send telemetry data regarding how it's being used. This data is used to determine how we can improve EasyImgur.
