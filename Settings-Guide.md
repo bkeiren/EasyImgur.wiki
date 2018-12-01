@@ -2,7 +2,7 @@
 
 EasyImgur has a number of different customizable settings. These can be accessed from the *General* tab in the EasyImgur settings window:
 
-![General settings tab screenshot](https://github.com/bkeiren/EasyImgur/tree/master/assets/guide/settings_general.png)
+![General settings tab screenshot](https://raw.githubusercontent.com/bkeiren/EasyImgur/master/assets/guide/settings_general.png)
 
 #### Copy links to clipboard
 Determines whether links to images that have successfully been uploaded are automatically placed on your clipboard (ready to be pasted somewhere with Ctrl+V).
