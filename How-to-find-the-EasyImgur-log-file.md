@@ -1,25 +1,30 @@
-Just like most software applications, EasyImgur keeps track of certain information that can help to find problems in a so-called "log file". This log-file is freely accessible to you, an EasyImgur user, and can help you or the developers of EasyImgur to identify the causes of issues. 
+Like most software, EasyImgur records information that helps diagnose problems in a **log file**. You can open this file at any time, and it can help you or the EasyImgur developers track down the cause of an issue.
 
-## Finding the EasyImgur log file
+## Finding the log file
 
-Open the Windows tray from the taskbar, and either **double-click** or **right-click the EasyImgur icon and choose "Settings..."**:
+1. In the system tray, either **double-click** the EasyImgur icon, or **right-click** it and select **Settings...**:
 
-> ![](https://raw.githubusercontent.com/bkeiren/EasyImgur/master/assets/guide/tray_icon_context_menu.png)
+   ![EasyImgur tray menu](https://raw.githubusercontent.com/bkeiren/EasyImgur/master/assets/guide/tray_icon_context_menu.png)
 
-Next, select the **Log** tab in EasyImgur. From here, you can choose to:
+2. Go to the **Log** tab:
 
-- **View the log file** in a text-editor (Windows may ask you which program to use to open .log file. You can choose Windows' own Notepad, or any text editor of your choice)
-- **Open the log-file's folder**. The log-file will be named **"easyimgur.log"**.
+   ![Log tab in the settings window](https://raw.githubusercontent.com/bkeiren/EasyImgur/master/assets/guide/settings_log.png)
 
-> ![](https://raw.githubusercontent.com/bkeiren/EasyImgur/master/assets/guide/settings_log.png)
+From the Log tab you can:
+
+| Option | What it does |
+|---|---|
+| **View the log file** | Opens the log in a text editor. If Windows asks which program to use for `.log` files, Notepad or any other text editor will do. |
+| **Open the log file's folder** | Opens the folder that contains the log file, `easyimgur.log`. |
 
 ## Sharing the log file
 
-You can share the EasyImgur log file with someone else by sending them the **"easyimgur.log"** file. 
-This file is contained within the log folder (instructions for how to open the log folder can be found here: [Finding the EasyImgur log file](#finding-the-easyimgur-log-file))
+To share the log with someone, such as when reporting a bug, send them the `easyimgur.log` file from the log folder. See [Finding the log file](#finding-the-log-file) for how to open that folder.
 
-### Sensitive information warning
-
-It is important to note that the log file can contain information you might not want to share with just anyone. For example, the log file may contain links, titles, and descriptions of images you have uploaded using EasyImgur, as well as some of the information needed to remove those images from Imgur. Additionally, it may contain information about your operating system version, language, etc.
-
-**The log file is never automatically shared with anyone by EasyImgur. *You* are in control of your log file; only share the log file with someone you trust.**
+> [!WARNING]
+> **The log file may contain information you don't want to share with just anyone**, including:
+> - Links, titles and descriptions of images you've uploaded with EasyImgur
+> - Some of the information needed to delete those images from Imgur
+> - Details about your system, such as your Windows version and language
+>
+> EasyImgur never shares the log file automatically. **You're in control of it: only share it with someone you trust.**
